@@ -1,0 +1,5 @@
+*.log
+.env
+*.xlsx
+*.csv
+__pycache__/

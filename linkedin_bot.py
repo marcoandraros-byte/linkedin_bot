@@ -12,51 +12,33 @@ import json
 # ==========================================
 # CONFIGURAÇÕES INICIAIS
 # ==========================================
-EMAIL = "marco.rosa@profittoinvestimentos.com.br"
-SENHA = "Enzoviado1!"
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "AIzaSyAGKlR23WtulGQTo5m_FL6E3U0mnUy_SpM")
+EMAIL = "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+SENHA = "XXXXXXXXXX"
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "XXXXXXXXXXXXXXXXX")
 client = genai.Client(api_key=GEMINI_API_KEY)
 MODEL = "gemini-2.5-flash"  # Gratuito, rápido e confirmado ativo na sua chave
 
 PERFIL_USUARIO = """
-Análise Estratégica de Perfil: Marco Antônio de Andrade da Rosa
+Análise Estratégica de Perfil: XXXXXXXXXXXXXXx
 
 EXECUTIVE SUMMARY:
-High-performance Financial Strategist and Civil Engineer (UFRGS / FGV) specialized in asset scaling,
-quantitative risk modeling, and operational transformation through cutting-edge technology.
-Proven track record of driving capital growth from R$ 170M to R$ 850M AUM within 4 years by pioneering
-the convergence of automated financial infrastructure, systemic underwriting, and rigorous portfolio metrics.
-Expert in leveraging AI-assisted software development and database integrations to internalize tech stacks,
-slashing operational costs by 55% while maximizing revenue efficiency in high-stakes environments.
-
+XXXXXXXXX
 EXPERIENCE:
-- Head of Special Situations & Portfolio Risk at Profitto Growth (Aug 2022–Present)
-  * 500% AUM expansion (R$170M → R$850M)
-  * Manages unit responsible for 70% of company total revenue
-  * Built end-to-end automated data infrastructure using Python and LLMs
-  * 55% reduction in operational software costs
-  * Structured complex financial vehicles: CRI, FIP, renewable energy assets
+1
 
-- Board Advisor at Otim.ai (March 2025–Present)
-  * Defines long-term vision, product roadmap, and automated system infrastructure
-  * Drives AI disruption through automated workflows, advanced APIs, and ML integration
+2
 
-- Investment Advisor at Eurostock Investimentos (Feb 2020–Jul 2022)
-  * Managed complex private portfolios for high-net-worth clients
+3
 
-- Infrastructure Project Analyst at Indigo Group (Feb 2019–Jan 2020)
-  * Managed CAPEX/OPEX for contracts exceeding R$50 million
+4
 
 TECHNICAL SKILLS:
-- Finance: Portfolio Risk Analytics, Underwriting, Capital Markets, CRI/FIP, Project Finance, ANCORD certified
-- Tech: Python, SQL, MQL5, API Integrations, LLMs (Gemini/Claude), Git, Server Management (PM2/Hyonix)
-- Languages: English (Fluent), Portuguese (Native)
+xxxxxxxx
 
 EDUCATION:
-- Postgraduate in Project Management – FGV, 2020
-- Bachelor in Civil Engineering – UFRGS, 2017
+xxxxxxxxx
 
-LOCATION: Porto Alegre, Brazil. Open to remote work (Brazil and international).
+LOCATION: x
 RESTRICTIONS: Does NOT want purely operational/administrative analyst roles or retail investment advisor (AAI) positions.
 """
 
